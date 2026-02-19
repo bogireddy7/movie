@@ -1,4 +1,4 @@
-const apiKey = "35db0795";
+const apiKey = "c60c485";
 
 const searchBtn = document.getElementById("searchBtn");
 const movieInput = document.getElementById("movieInput");
@@ -35,3 +35,4 @@ searchBtn.addEventListener("click", () => {
             movieResult.innerHTML = "<p>⚠️ Something went wrong!</p>";
         });
 });
+
